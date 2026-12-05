@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ylfeid</title>
+  <meta name="description" content="Interactive WebGPU simulations: the Antikythera mechanism, a wind tunnel, the acoustics of Epidaurus and a quantum wave sandbox.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="ylfeid">
+  <meta property="og:description" content="Interactive WebGPU simulations you can run in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-img"></div>
+    <div class="bg-img"></div>
+    <canvas id="ripple"></canvas>
+    <div class="scrim"></div>
+  </div>
+
+  <div class="site">
+    <header class="top">
+      <a class="name" href="./">ylfeid</a>
+      <nav class="links" aria-label="Social">
+        <a href="https://www.linkedin.com/in/kron-kastrati-316069358/" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 2h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Zm1 7.5V18h2.6V9.5H6Zm1.3-1.3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM11 9.5V18h2.6v-4.6c0-1.1.6-1.9 1.7-1.9s1.4.8 1.4 1.9V18h2.6v-5.1c0-2.2-.8-3.6-3-3.6-1.3 0-2.3.6-2.8 1.4V9.5H11Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/k4strati" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M8 2h8a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6Zm0 2a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8a4 4 0 0 0-4-4H8Zm4 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
+        </a>
+        <a href="https://github.com/ylfeid" aria-label="GitHub">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="visually-hidden">Projects</h1>
+      <ol class="projects">
+        <li class="project" data-image="media/antikythera.jpg" data-video="media/antikythera.mp4">
+          <a class="project-link" href="https://ylfeid.github.io/antikythera/">
+            <span class="project-name">Antikythera</span>
+            <span class="project-meta">astronomy · 2026</span>
+          </a>
+          <div class="project-detail"><div class="project-detail-inner">
+            <div class="media"><img src="media/antikythera.jpg" alt="Exploded view of the Antikythera mechanism's bronze gear train" width="1280" height="800" loading="lazy"></div>
+            <p>The Antikythera mechanism in the browser: all 69 gears with exact rational kinematics, checked against a modern ephemeris and real eclipses.</p>
+            <p class="project-actions"><a href="https://ylfeid.github.io/antikythera/">launch demo ↗</a><a href="https://github.com/ylfeid/antikythera">source ↗</a></p>
+          </div></div>
+        </li>
+        <li class="project" data-image="media/epidaurus.jpg" data-video="media/epidaurus.mp4">
+          <a class="project-link" href="https://ylfeid.github.io/epidaurus/">
+            <span class="project-name">Epidaurus</span>
+            <span class="project-meta">acoustics · 2026</span>
+          </a>
+          <div class="project-detail"><div class="project-detail-inner">
+            <div class="media"><img src="media/epidaurus.jpg" alt="Sound waves spreading over the stepped seat rows of the ancient theatre" width="1280" height="800" loading="lazy"></div>
+            <p>The acoustics of the ancient theatre at Epidaurus: an FDTD wave simulation, with auralization of the seat-row filter.</p>
+            <p class="project-actions"><a href="https://ylfeid.github.io/epidaurus/">launch demo ↗</a><a href="https://github.com/ylfeid/epidaurus">source ↗</a></p>
+          </div></div>
+        </li>
+        <li class="project" data-image="media/aeolus.jpg" data-video="media/aeolus.mp4">
+          <a class="project-link" href="https://ylfeid.github.io/aeolus/">
+            <span class="project-name">Aeolus</span>
+            <span class="project-meta">fluid dynamics · 2026</span>
+          </a>
+          <div class="project-detail"><div class="project-detail-inner">
+            <div class="media"><img src="media/aeolus.jpg" alt="Vortex street shedding behind a cylinder, vorticity in blue and orange" width="1280" height="800" loading="lazy"></div>
+            <p>A browser wind tunnel: lattice Boltzmann flow around airfoils, cylinders and car bodies, with lift–drag polars and Strouhal sweeps.</p>
+            <p class="project-actions"><a href="https://ylfeid.github.io/aeolus/">launch demo ↗</a><a href="https://github.com/ylfeid/aeolus">source ↗</a></p>
+          </div></div>
+        </li>
+        <li class="project" data-image="media/wavefront.jpg" data-video="media/wavefront.mp4">
+          <a class="project-link" href="https://ylfeid.github.io/wavefront/">
+            <span class="project-name">Wavefront</span>
+            <span class="project-meta">quantum · 2025</span>
+          </a>
+          <div class="project-detail"><div class="project-detail-inner">
+            <div class="media"><img src="media/wavefront.jpg" alt="Double-slit interference pattern of a quantum wave packet, in purple and orange" width="1280" height="800" loading="lazy"></div>
+            <p>A real-time 2D Schrödinger equation sandbox, solved with a split-step Fourier method in WebGPU compute shaders.</p>
+            <p class="project-actions"><a href="https://ylfeid.github.io/wavefront/">launch demo ↗</a><a href="https://github.com/ylfeid/wavefront">source ↗</a></p>
+          </div></div>
+        </li>
+      </ol>
+    </main>
+
+    <footer class="foot">
+      <span>© 2026 Kron Kastrati</span>
+    </footer>
+  </div>
+</body>
+</html>
