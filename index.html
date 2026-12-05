@@ -1,94 +1,219 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ylfeid</title>
-  <meta name="description" content="Interactive WebGPU simulations: the Antikythera mechanism, a wind tunnel, the acoustics of Epidaurus and a quantum wave sandbox.">
-  <meta name="theme-color" content="#000000">
-  <meta property="og:title" content="ylfeid">
-  <meta property="og:description" content="Interactive WebGPU simulations you can run in your browser.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23fff'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>invokyr-vsync-settings-profile-manager - Vsync Settings &amp; Frame Limit Utility for Windows</title>
+<meta name="description" content="invokyr-vsync-settings-profile-manager is a Windows utility for Invokyr users who want simple control over vsync settings, graphics settings, frame limit options, and saved profiles for PC gaming.">
+<meta name="keywords" content="2026, display, frame-limit, game-tools, graphics, invokyr, pc-gaming, performance, profiles, settings, vsync, windows">
+<meta name="robots" content="index, follow">
+<meta name="author" content="invokyr-vsync-settings-profile-manager">
+<meta property="og:title" content="invokyr-vsync-settings-profile-manager - Tame Vsync and Frame Limits">
+<meta property="og:description" content="A Windows utility for managing vsync settings, graphics settings, frame limit choices, and profiles in one clear place.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="invokyr-vsync-settings-profile-manager - Tame Vsync and Frame Limits">
+<meta name="twitter:description" content="Manage vsync settings, graphics settings, frame limit options, and profiles with a Windows utility built for Invokyr users.">
 </head>
-<body>
-  <div class="bg" aria-hidden="true">
-    <div class="bg-img"></div>
-    <div class="bg-img"></div>
-    <canvas id="ripple"></canvas>
-    <div class="scrim"></div>
-  </div>
+<body style="margin:0; padding:0; background:#f4f6fb; color:#1f2937; font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.65;">
+<main style="max-width:980px; margin:0 auto; padding:clamp(24px, 5vw, 56px) 18px 72px;">
+<header style="padding:clamp(22px, 4vw, 40px); background:#ffffff; border-radius:24px; box-shadow:0 18px 45px rgba(31,41,55,0.10); border:1px solid #e5e7eb; margin-bottom:28px;">
+<h1 style="margin:0 0 16px; font-size:clamp(1.85rem, 4.2vw, 3rem); line-height:1.12; letter-spacing:-0.03em; color:#111827;">invokyr-vsync-settings-profile-manager - Tame Vsync and Frame Limits</h1>
+<p style="margin:0 0 22px; font-size:clamp(1rem, 1.6vw, 1.18rem); color:#4b5563; max-width:760px;">A Windows utility for Invokyr users who want one clear place to manage vsync settings, graphics settings, and frame limit choices. It is built for everyday PC gaming setups and for anyone who prefers a straightforward settings workflow instead of scattered options.</p>
+<a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="display:inline-block; padding:16px 30px; border-radius:999px; background:linear-gradient(135deg, #ff6b6b 0%, #feca57 42%, #48dbfb 100%); color:#111827; font-weight:800; text-decoration:none; border:2px solid #ffffff; box-shadow:0 14px 28px rgba(72,219,251,0.30); font-size:1.05rem;">⬇️ Download for Windows</a>
+</header>
 
-  <div class="site">
-    <header class="top">
-      <a class="name" href="./">ylfeid</a>
-      <nav class="links" aria-label="Social">
-        <a href="https://www.linkedin.com/in/kron-kastrati-316069358/" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 2h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Zm1 7.5V18h2.6V9.5H6Zm1.3-1.3a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM11 9.5V18h2.6v-4.6c0-1.1.6-1.9 1.7-1.9s1.4.8 1.4 1.9V18h2.6v-5.1c0-2.2-.8-3.6-3-3.6-1.3 0-2.3.6-2.8 1.4V9.5H11Z"/></svg>
-        </a>
-        <a href="https://www.instagram.com/k4strati" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M8 2h8a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6Zm0 2a4 4 0 0 0-4 4v8a4 4 0 0 0 4 4h8a4 4 0 0 0 4-4V8a4 4 0 0 0-4-4H8Zm4 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg>
-        </a>
-        <a href="https://github.com/ylfeid" aria-label="GitHub">
-          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-        </a>
-      </nav>
-    </header>
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🚀 What This Utility Does</h2>
+<p style="margin:0 0 14px; color:#374151;">The application focuses on three practical areas: vsync settings, graphics settings, and frame limit control. Vsync settings help manage screen tearing and display timing. Graphics settings let you keep your preferred visual options in view. Frame limit settings help you set a cap that matches the way you want your games to run.</p>
+<p style="margin:0 0 14px; color:#374151;">Instead of changing options in several places, you can keep the values you use most often in a profile. A profile is simply a saved group of settings. That makes it easier to return to a familiar setup for a game, a monitor, or a display mode without starting over each time.</p>
+<p style="margin:0; color:#374151;">The utility is designed for Windows desktop use and for people who want a clear, non-technical way to manage Invokyr-related graphics and performance preferences. You do not need programming knowledge to use the settings or to work with profiles.</p>
+</section>
 
-    <main>
-      <h1 class="visually-hidden">Projects</h1>
-      <ol class="projects">
-        <li class="project" data-image="media/aeolus.jpg" data-video="media/aeolus.mp4">
-          <a class="project-link" href="https://ylfeid.xyz/aeolus/">
-            <span class="project-name">Aeolus</span>
-            <span class="project-meta">fluid dynamics · 2026</span>
-          </a>
-          <div class="project-detail"><div class="project-detail-inner">
-            <div class="media"><img src="media/aeolus.jpg" alt="Vortex street shedding behind a cylinder, vorticity in blue and orange" width="1280" height="800" loading="lazy"></div>
-            <p>A browser wind tunnel: lattice Boltzmann flow around airfoils, cylinders and car bodies, with lift–drag polars and Strouhal sweeps.</p>
-            <p class="project-actions"><a href="https://ylfeid.xyz/aeolus/">launch demo ↗</a><a href="https://github.com/ylfeid/aeolus">source ↗</a></p>
-          </div></div>
-        </li>
-        <li class="project" data-image="media/wavefront.jpg" data-video="media/wavefront.mp4">
-          <a class="project-link" href="https://ylfeid.xyz/wavefront/">
-            <span class="project-name">Wavefront</span>
-            <span class="project-meta">quantum · 2025</span>
-          </a>
-          <div class="project-detail"><div class="project-detail-inner">
-            <div class="media"><img src="media/wavefront.jpg" alt="Double-slit interference pattern of a quantum wave packet, in purple and orange" width="1280" height="800" loading="lazy"></div>
-            <p>A real-time 2D Schrödinger equation sandbox, solved with a split-step Fourier method in WebGPU compute shaders.</p>
-            <p class="project-actions"><a href="https://ylfeid.xyz/wavefront/">launch demo ↗</a><a href="https://github.com/ylfeid/wavefront">source ↗</a></p>
-          </div></div>
-        </li>
-        <li class="project" data-image="media/epidaurus.jpg" data-video="media/epidaurus.mp4">
-          <a class="project-link" href="https://ylfeid.xyz/epidaurus/">
-            <span class="project-name">Epidaurus</span>
-            <span class="project-meta">acoustics · 2026</span>
-          </a>
-          <div class="project-detail"><div class="project-detail-inner">
-            <div class="media"><img src="media/epidaurus.jpg" alt="Sound waves spreading over the stepped seat rows of the ancient theatre" width="1280" height="800" loading="lazy"></div>
-            <p>The acoustics of the ancient theatre at Epidaurus: an FDTD wave simulation, with auralization of the seat-row filter.</p>
-            <p class="project-actions"><a href="https://ylfeid.xyz/epidaurus/">launch demo ↗</a><a href="https://github.com/ylfeid/epidaurus">source ↗</a></p>
-          </div></div>
-        </li>
-        <li class="project" data-image="media/antikythera.jpg" data-video="media/antikythera.mp4">
-          <a class="project-link" href="https://ylfeid.xyz/antikythera/">
-            <span class="project-name">Antikythera</span>
-            <span class="project-meta">astronomy · 2026</span>
-          </a>
-          <div class="project-detail"><div class="project-detail-inner">
-            <div class="media"><img src="media/antikythera.jpg" alt="Exploded view of the Antikythera mechanism's bronze gear train" width="1280" height="800" loading="lazy"></div>
-            <p>The Antikythera mechanism in the browser: all 69 gears with exact rational kinematics, checked against a modern ephemeris and real eclipses.</p>
-            <p class="project-actions"><a href="https://ylfeid.xyz/antikythera/">launch demo ↗</a><a href="https://github.com/ylfeid/antikythera">source ↗</a></p>
-          </div></div>
-        </li>
-      </ol>
-    </main>
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 20px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🧩 Main Features</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:16px;">
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Profile Manager</h3>
+<p style="margin:0; color:#4b5563;">Save your preferred vsync, graphics, and frame limit choices as named profiles, then switch back to them when needed.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Vsync Controls</h3>
+<p style="margin:0; color:#4b5563;">Keep vsync settings easy to find and easy to compare when you want to reduce tearing or adjust display timing.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Frame Limit Options</h3>
+<p style="margin:0; color:#4b5563;">Set and store frame limit values so your performance preferences stay organized across different setups.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Graphics Settings Overview</h3>
+<p style="margin:0; color:#4b5563;">Group graphics settings with the rest of your Invokyr-related preferences for a cleaner, more consistent workflow.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Quick Profile Switching</h3>
+<p style="margin:0; color:#4b5563;">Move between saved setups without rebuilding every option by hand each time you change games or displays.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Windows Utility Focus</h3>
+<p style="margin:0; color:#4b5563;">Built around Windows PC gaming and display workflows, with a layout made for everyday settings management.</p>
+</div>
+</div>
+</section>
 
-    <footer class="foot">
-      <span>© 2026 Kron Kastrati</span>
-    </footer>
-  </div>
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🎯 Built for Simple Profile Switching</h2>
+<p style="margin:0 0 14px; color:#374151;">A settings profile is useful when you want the same starting point again and again. For example, one profile can hold the vsync and frame limit values you like for a particular game, while another profile can hold a different setup for another display or performance goal.</p>
+<p style="margin:0 0 14px; color:#374151;">This approach keeps your choices visible and repeatable. It also makes it easier to test a change: save a profile before you adjust a setting, try the new value, and return to the saved profile if the result does not feel right.</p>
+<ul style="margin:0; padding-left:20px; color:#374151;">
+<li style="margin-bottom:8px;">Keep one profile for each game or display setup you use often.</li>
+<li style="margin-bottom:8px;">Use clear profile names so you can find the right setup quickly.</li>
+<li style="margin-bottom:8px;">Store vsync, graphics, and frame limit preferences together.</li>
+<li style="margin-bottom:0;">Return to a known setup after testing new display or performance options.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🖥️ Everyday Use</h2>
+<p style="margin:0 0 14px; color:#374151;">Open the utility, review the available vsync and graphics settings, and choose the frame limit value you want to keep. Save that group of choices as a profile with a name that makes sense to you. Later, load the profile when you want the same combination again.</p>
+<p style="margin:0 0 14px; color:#374151;">The interface is intended for normal desktop use, so the main workflow stays simple: open the utility, adjust the settings you recognize, save the profile, and reuse it. There is no need to edit files by hand or work through advanced command-line steps.</p>
+<p style="margin:0; color:#374151;">Because the utility is centered on profiles, it works well for people who like to keep a stable setup for regular play and a separate setup for testing frame limits, vsync behavior, or graphics changes.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">⬇️ Download and Setup</h2>
+<p style="margin:0 0 18px; color:#374151; font-size:1.05rem;">Visit <a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="color:#2563eb; font-weight:700; text-decoration:underline;">this link</a> to download the application.</p>
+<p style="margin:0 0 20px;"><a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="display:inline-block; padding:15px 30px; border-radius:14px; background:#2563eb; color:#ffffff; font-weight:800; text-decoration:none; box-shadow:0 12px 24px rgba(37,99,235,0.25); font-size:1.02rem;">Download the application</a></p>
+<p style="margin:0; color:#4b5563;">The link above is the primary download source for this repository. It leads to the releases page where the application is available for Windows users.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🔧 Tips for Smooth Results</h2>
+<ul style="margin:0; padding-left:20px; color:#374151;">
+<li style="margin-bottom:8px;">Use profile names that match the game, monitor, or setup you are saving.</li>
+<li style="margin-bottom:8px;">Change one setting at a time so you can tell which change made the difference.</li>
+<li style="margin-bottom:8px;">Keep a baseline profile before testing new vsync or frame limit values.</li>
+<li style="margin-bottom:8px;">Use the same download link when you want to check for an updated release.</li>
+<li style="margin-bottom:0;">Keep your display and graphics preferences organized in profiles<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>invokyr-vsync-settings-profile-manager - Vsync Settings &amp; Frame Limit Utility for Windows</title>
+<meta name="description" content="invokyr-vsync-settings-profile-manager is a Windows utility for Invokyr users who want simple control over vsync settings, graphics settings, frame limit options, and saved profiles for PC gaming.">
+<meta name="keywords" content="2026, display, frame-limit, game-tools, graphics, invokyr, pc-gaming, performance, profiles, settings, vsync, windows">
+<meta name="robots" content="index, follow">
+<meta name="author" content="invokyr-vsync-settings-profile-manager">
+<meta property="og:title" content="invokyr-vsync-settings-profile-manager - Tame Vsync and Frame Limits">
+<meta property="og:description" content="A Windows utility for managing vsync settings, graphics settings, frame limit choices, and profiles in one clear place.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="invokyr-vsync-settings-profile-manager - Tame Vsync and Frame Limits">
+<meta name="twitter:description" content="Manage vsync settings, graphics settings, frame limit options, and profiles with a Windows utility built for Invokyr users.">
+</head>
+<body style="margin:0; padding:0; background:#f4f6fb; color:#1f2937; font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height:1.65;">
+<main style="max-width:980px; margin:0 auto; padding:clamp(24px, 5vw, 56px) 18px 72px;">
+
+<header style="padding:clamp(22px, 4vw, 40px); background:#ffffff; border-radius:24px; box-shadow:0 18px 45px rgba(31,41,55,0.10); border:1px solid #e5e7eb; margin-bottom:28px;">
+<h1 style="margin:0 0 16px; font-size:clamp(1.85rem, 4.2vw, 3rem); line-height:1.12; letter-spacing:-0.03em; color:#111827;">invokyr-vsync-settings-profile-manager - Tame Vsync and Frame Limits</h1>
+<p style="margin:0 0 22px; font-size:clamp(1rem, 1.6vw, 1.18rem); color:#4b5563; max-width:760px;">A Windows utility for Invokyr users who want one clear place to manage vsync settings, graphics settings, and frame limit choices. It is built for everyday PC gaming setups and for anyone who prefers a straightforward settings workflow instead of scattered options.</p>
+<a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="display:inline-block; padding:16px 30px; border-radius:999px; background:linear-gradient(135deg, #ff6b6b 0%, #feca57 42%, #48dbfb 100%); color:#111827; font-weight:800; text-decoration:none; border:2px solid #ffffff; box-shadow:0 14px 28px rgba(72,219,251,0.30); font-size:1.05rem;">⬇️ Download for Windows</a>
+</header>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🚀 What This Utility Does</h2>
+<p style="margin:0 0 14px; color:#374151;">The application focuses on three practical areas: vsync settings, graphics settings, and frame limit control. Vsync settings help manage screen tearing and display timing. Graphics settings let you keep your preferred visual options in view. Frame limit settings help you set a cap that matches the way you want your games to run.</p>
+<p style="margin:0 0 14px; color:#374151;">Instead of changing options in several places, you can keep the values you use most often in a profile. A profile is simply a saved group of settings. That makes it easier to return to a familiar setup for a game, a monitor, or a display mode without starting over each time.</p>
+<p style="margin:0; color:#374151;">The utility is designed for Windows desktop use and for people who want a clear, non-technical way to manage Invokyr-related graphics and performance preferences. You do not need programming knowledge to use the settings or to work with profiles.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 20px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🧩 Main Features</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:16px;">
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Profile Manager</h3>
+<p style="margin:0; color:#4b5563;">Save your preferred vsync, graphics, and frame limit choices as named profiles, then switch back to them when needed.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Vsync Controls</h3>
+<p style="margin:0; color:#4b5563;">Keep vsync settings easy to find and easy to compare when you want to reduce tearing or adjust display timing.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Frame Limit Options</h3>
+<p style="margin:0; color:#4b5563;">Set and store frame limit values so your performance preferences stay organized across different setups.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Graphics Settings Overview</h3>
+<p style="margin:0; color:#4b5563;">Group graphics settings with the rest of your Invokyr-related preferences for a cleaner, more consistent workflow.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Quick Profile Switching</h3>
+<p style="margin:0; color:#4b5563;">Move between saved setups without rebuilding every option by hand each time you change games or displays.</p>
+</div>
+<div style="background:#f9fafb; border:1px solid #e5e7eb; border-radius:16px; padding:18px; box-shadow:0 6px 16px rgba(31,41,55,0.05);">
+<h3 style="margin:0 0 8px; font-size:1.05rem; color:#111827;">Windows Utility Focus</h3>
+<p style="margin:0; color:#4b5563;">Built around Windows PC gaming and display workflows, with a layout made for everyday settings management.</p>
+</div>
+</div>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🎯 Built for Simple Profile Switching</h2>
+<p style="margin:0 0 14px; color:#374151;">A settings profile is useful when you want the same starting point again and again. For example, one profile can hold the vsync and frame limit values you like for a particular game, while another profile can hold a different setup for another display or performance goal.</p>
+<p style="margin:0 0 14px; color:#374151;">This approach keeps your choices visible and repeatable. It also makes it easier to test a change: save a profile before you adjust a setting, try the new value, and return to the saved profile if the result does not feel right.</p>
+<ul style="margin:0; padding-left:20px; color:#374151;">
+<li style="margin-bottom:8px;">Keep one profile for each game or display setup you use often.</li>
+<li style="margin-bottom:8px;">Use clear profile names so you can find the right setup quickly.</li>
+<li style="margin-bottom:8px;">Store vsync, graphics, and frame limit preferences together.</li>
+<li style="margin-bottom:0;">Return to a known setup after testing new display or performance options.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🖥️ Everyday Use</h2>
+<p style="margin:0 0 14px; color:#374151;">Open the utility, review the available vsync and graphics settings, and choose the frame limit value you want to keep. Save that group of choices as a profile with a name that makes sense to you. Later, load the profile when you want the same combination again.</p>
+<p style="margin:0 0 14px; color:#374151;">The interface is intended for normal desktop use, so the main workflow stays simple: open the utility, adjust the settings you recognize, save the profile, and reuse it. There is no need to edit files by hand or work through advanced command-line steps.</p>
+<p style="margin:0; color:#374151;">Because the utility is centered on profiles, it works well for people who like to keep a stable setup for regular play and a separate setup for testing frame limits, vsync behavior, or graphics changes.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">⬇️ Download and Setup</h2>
+<p style="margin:0 0 18px; color:#374151; font-size:1.05rem;">Visit <a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="color:#2563eb; font-weight:700; text-decoration:underline;">this link</a> to download the application.</p>
+<p style="margin:0 0 20px;"><a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="display:inline-block; padding:15px 30px; border-radius:14px; background:#2563eb; color:#ffffff; font-weight:800; text-decoration:none; box-shadow:0 12px 24px rgba(37,99,235,0.25); font-size:1.02rem;">Download the application</a></p>
+<p style="margin:0; color:#4b5563;">The link above is the primary download source for this repository. It leads to the releases page where the application is available for Windows users.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">🔧 Tips for Smooth Results</h2>
+<ul style="margin:0; padding-left:20px; color:#374151;">
+<li style="margin-bottom:8px;">Use profile names that match the game, monitor, or setup you are saving.</li>
+<li style="margin-bottom:8px;">Change one setting at a time so you can tell which change made the difference.</li>
+<li style="margin-bottom:8px;">Keep a baseline profile before testing new vsync or frame limit values.</li>
+<li style="margin-bottom:8px;">Use the same download link when you want to check for an updated release.</li>
+<li style="margin-bottom:0;">Keep your display and graphics preferences organized in profiles so you can compare setups without confusion.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">❓ Troubleshooting Profiles</h2>
+<p style="margin:0 0 14px; color:#374151;">If a profile does not seem to apply the setup you expect, open the profile again and check each saved value one by one. Compare the vsync setting, the graphics setting, and the frame limit value. This makes it easy to spot a value that was changed after the profile was saved.</p>
+<p style="margin:0 0 14px; color:#374151;">If you have several profiles with similar names, rename them so each one clearly describes the game or display it belongs to. Clear names reduce the chance of loading the wrong setup during a quick switch.</p>
+<p style="margin:0; color:#374151;">If you are testing a new frame limit or vsync choice, keep the older profile available. You can then return to the older profile after the test and continue with the setup you already know.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:clamp(20px, 3.5vw, 34px); margin-bottom:22px; box-shadow:0 10px 28px rgba(31,41,55,0.07); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 14px; font-size:clamp(1.4rem, 2.4vw, 1.85rem); line-height:1.2; color:#111827;">💬 Common Questions</h2>
+<h3 style="margin:18px 0 6px; font-size:1.05rem; color:#111827;">Do I need programming knowledge?</h3>
+<p style="margin:0 0 14px; color:#374151;">No. The utility is intended for everyday Windows users who want to manage settings and profiles through a normal desktop interface.</p>
+<h3 style="margin:18px 0 6px; font-size:1.05rem; color:#111827;">What is a profile?</h3>
+<p style="margin:0 0 14px; color:#374151;">A profile is a saved group of settings. In this utility, it can hold your vsync, graphics, and frame limit preferences together.</p>
+<h3 style="margin:18px 0 6px; font-size:1.05rem; color:#111827;">Can I keep more than one setup?</h3>
+<p style="margin:0 0 14px; color:#374151;">Yes. Profiles are useful for keeping separate setups for different games, displays, or performance choices.</p>
+<h3 style="margin:18px 0 6px; font-size:1.05rem; color:#111827;">Where do I download the application?</h3>
+<p style="margin:0; color:#374151;">Visit <a href="https://github.com/unpredictive-vannevarbush3351/invokyr-vsync-settings-profile-manager/releases" style="color:#2563eb; font-weight:700; text-decoration:underline;">this link</a> to download the application.</p>
+</section>
+
+</main>
 </body>
 </html>
